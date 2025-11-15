@@ -1,0 +1,17 @@
+{
+  "name": "AxessTech",
+  "version": "1.0.0",
+  "description": "Axess Technology website",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 5502 -o",
+    "dev": "http-server -p 5502 -o"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+

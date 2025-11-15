@@ -30,6 +30,9 @@ class MyMobileMenu extends HTMLElement {
               <a class="" href="placement-guaranteed-program.html">Placement Assistance Program</a>
             </li>
             <li>
+              <a class="" href="training-fees-structure.html">Our Course</a>
+            </li>
+            <li>
               <a class="menu-arrow" href="#">Support Services</a>
               <ul class="sub-menu">
                 <li>

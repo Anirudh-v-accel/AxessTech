@@ -30,6 +30,9 @@ class MyHeader extends HTMLElement {
                             <a href="placement-guaranteed-program.html">Placement Assistance Program</a>
                           </li>
                           <li>
+                            <a href="training-fees-structure.html">Our Course</a>
+                          </li>
+                          <li>
                             <a href="#">Support Services<i class="fi fi-ss-angle-small-down"></i></a>
                             <ul class="sub-menu">
                               <li><a href="interview-support.html">Interview Support</a></li>
